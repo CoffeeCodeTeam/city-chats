@@ -180,4 +180,4 @@ Can't find your city? Reach out — and we'll create a chat!
 
 ---
 
-*Обновлено / Updated: 29.11.2026 10:11 (MSK) | Всего городов / Total cities: 125*
+*Обновлено / Updated: 06.12.2026 10:00 (MSK) | Всего городов / Total cities: 133*
