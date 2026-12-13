@@ -167,6 +167,7 @@ Find your city and join the local chat!
 | Уральск / Uralsk | [Присоединиться / Join](https://telegram.me/+_mA7qBg2VqwzNjcy) |
 | Усть-Каменогорск / Ust-Kamenogorsk | [Присоединиться / Join](https://telegram.me/+A0o0YlkQC-MzMjIy) |
 | Уфа / Ufa | [Присоединиться / Join](https://telegram.me/+IY-hH2ATgOY4ODYy) |
+| Хабаровск / Khabarovsk | [Присоединиться / Join](https://telegram.me/+oAS21aqp8uc3NDIy) |
 | Хельсинки / Helsinki | [Присоединиться / Join](https://telegram.me/+0Z8isPJC2Js0ZjQy) |
 | Хургада / Hurghada | [Присоединиться / Join](https://telegram.me/+CrGrFUvmPHRlN2Ey) |
 | Цюрих / Zurich | [Присоединиться / Join](https://telegram.me/+rbSGiNE5RHtkYThi) |
@@ -189,4 +190,4 @@ Can't find your city? Reach out — and we'll create a chat!
 
 ---
 
-*Обновлено / Updated: 06.12.2026 10:00 (MSK) | Всего городов / Total cities: 133*
+*Обновлено / Updated: 13.12.2026 10:00 (MSK) | Всего городов / Total cities: 143*
