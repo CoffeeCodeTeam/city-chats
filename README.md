@@ -43,13 +43,16 @@ Find your city and join the local chat!
 | Амстердам / Amsterdam | [Присоединиться / Join](https://telegram.me/coffeecode_amsterdam) |
 | Анталья / Antalya | [Присоединиться / Join](https://telegram.me/coffeecode_antalya) |
 | Астана / Astana | [Присоединиться / Join](https://telegram.me/coffeecode_astana) |
+| Астрахань / Astrakhan | [Присоединиться / Join](https://telegram.me/+4X1Ng_9oYN80Zjgy) |
 | Атырау / Atyrau | [Присоединиться / Join](https://telegram.me/+K_t_t3rs2DwyMGEy) |
 | Афины / Athens | [Присоединиться / Join](https://telegram.me/+JyiW_3NKiqFjNWFi) |
 | Баку / Baku | [Присоединиться / Join](https://telegram.me/coffeecode_baku) |
 | Бали / Bali | [Присоединиться / Join](https://telegram.me/coffeecode_bali) |
 | Бангкок / Bangkok | [Присоединиться / Join](https://telegram.me/coffeecode_bangkok) |
+| Бар / Bar | [Присоединиться / Join](https://telegram.me/+BoEiwwfyTq9iY2E6) |
 | Барнаул / Barnaul | [Присоединиться / Join](https://telegram.me/+JwG31TGMDws4ZWIy) |
 | Барселона / Barcelona | [Присоединиться / Join](https://telegram.me/+zJPcGDv1j0pmMWZi) |
+| Батайск / Bataysk | [Присоединиться / Join](https://telegram.me/+34Gfeo2BQwwwMzBi) |
 | Батуми / Batumi | [Присоединиться / Join](https://telegram.me/coffeecode_batumi) |
 | Белгород / Belgorod | [Присоединиться / Join](https://telegram.me/+YkbKP8QSuWFmMTgy) |
 | Белград / Belgrade | [Присоединиться / Join](https://telegram.me/coffeecode_belgrade) |
@@ -77,7 +80,9 @@ Find your city and join the local chat!
 | Воронеж / Voronezh | [Присоединиться / Join](https://telegram.me/coffeecode_voronezh) |
 | Гомель / Gomel | [Присоединиться / Join](https://telegram.me/+Izk9Fn8IBakyNjMy) |
 | Дананг / Danang | [Присоединиться / Join](https://telegram.me/+crnCOYFodNRjN2Ey) |
+| Днепропетровск / Dnipro | [Присоединиться / Join](https://telegram.me/+Ti21Hab7mt9iYTli) |
 | Днепряны / Dnipriany | [Присоединиться / Join](https://telegram.me/+q3Pngtzyu-84YWQ6) |
+| Долгопрудный / Dolgoprudny | [Присоединиться / Join](https://telegram.me/+C6U0m7FORec1OThi) |
 | Дубай / Dubai | [Присоединиться / Join](https://telegram.me/+8f2U22ybO1c5NWEy) |
 | Дублин / Dublin | [Присоединиться / Join](https://telegram.me/+MsSMhp8Adr5lZDAy) |
 | Душанбе / Dushanbe | [Присоединиться / Join](https://telegram.me/+ZEiby2ZmXvY2Y2I6) |
@@ -87,6 +92,7 @@ Find your city and join the local chat!
 | Зеленоград / Zelenograd | [Присоединиться / Join](https://telegram.me/+TPClWoonEQhmYTUy) |
 | Иваново / Ivanovo | [Присоединиться / Join](https://telegram.me/+oyyb3j6By9kyZTQy) |
 | Ижевск / Izhevsk | [Присоединиться / Join](https://telegram.me/+DB4HJIZ5Bic1OTVi) |
+| Ингушетия / Ingushetia | [Присоединиться / Join](https://telegram.me/+ZkSpQgMtReUxYzc6) |
 | Йошкар-Ола / Yoshkar-Ola | [Присоединиться / Join](https://telegram.me/+DYLbYOKjozk4OGQ6) |
 | Казань / Kazan | [Присоединиться / Join](https://telegram.me/coffeecode_kazan) |
 | Калининград / Kaliningrad | [Присоединиться / Join](https://telegram.me/coffeecode_kaliningrad) |
@@ -107,6 +113,7 @@ Find your city and join the local chat!
 | Липецк / Lipetsk | [Присоединиться / Join](https://telegram.me/+GXhj2NunHYgzOWYy) |
 | Лиссабон / Lisbon | [Присоединиться / Join](https://telegram.me/+ODmspLUejABmYjNi) |
 | Лондон / London | [Присоединиться / Join](https://telegram.me/coffeecode_london) |
+| Магнитогорск / Magnitogorsk | [Присоединиться / Join](https://telegram.me/+LwCX5NSj4SBlMzMy) |
 | Мадрид / Madrid | [Присоединиться / Join](https://telegram.me/+GyR0lwOy8TQ5MWIy) |
 | Малага / Malaga | [Присоединиться / Join](https://telegram.me/+NF0mPt7UuK1kOTIy) |
 | Марбелья / Marbella | [Присоединиться / Join](https://telegram.me/+B4gBt_gDwdphYmIy) |
@@ -124,6 +131,7 @@ Find your city and join the local chat!
 | Новосибирск / Novosibirsk | [Присоединиться / Join](https://telegram.me/coffeecode_novosibirsk) |
 | Нячанг / Nha Trang | [Присоединиться / Join](https://telegram.me/+3gWzkLMBfXAwMTJi) |
 | Омск / Omsk | [Присоединиться / Join](https://telegram.me/+TtuJz5T10XljMGMy) |
+| Орел / Oryol | [Присоединиться / Join](https://telegram.me/+ZZCAxO-uSlY4N2Qy) |
 | Осло / Oslo | [Присоединиться / Join](https://telegram.me/+srffRq99PFZhNjMy) |
 | Ош / Osh | [Присоединиться / Join](https://telegram.me/+ZmOfO62pWAY2Mjdi) |
 | Париж / Paris | [Присоединиться / Join](https://telegram.me/+8SYZofN6_JQxNDgy) |
@@ -152,7 +160,9 @@ Find your city and join the local chat!
 | Стамбул / Istanbul | [Присоединиться / Join](https://telegram.me/coffeecode_istanbul) |
 | Стокгольм / Stockholm | [Присоединиться / Join](https://telegram.me/+xvQGlJs935A5MTQy) |
 | Суботица / Subotica | [Присоединиться / Join](https://telegram.me/+GYrZePMESQQxMTAy) |
+| Сыктывкар / Syktyvkar | [Присоединиться / Join](https://telegram.me/+qgJScEfLjbJhOGMy) |
 | Таллин / Tallinn | [Присоединиться / Join](https://telegram.me/+rSvFg4O7rFpkOTNi) |
+| Тамбов / Tambov | [Присоединиться / Join](https://telegram.me/+Tegn5B9pK7ljYjgy) |
 | Тампере / Tampere | [Присоединиться / Join](https://telegram.me/+G-3Xo4-ni4U2YTQ6) |
 | Ташкент / Tashkent | [Присоединиться / Join](https://telegram.me/coffeecode_tashkent) |
 | Тбилиси / Tbilisi | [Присоединиться / Join](https://telegram.me/coffeecode_tbilisi) |
@@ -168,11 +178,13 @@ Find your city and join the local chat!
 | Усть-Каменогорск / Ust-Kamenogorsk | [Присоединиться / Join](https://telegram.me/+A0o0YlkQC-MzMjIy) |
 | Уфа / Ufa | [Присоединиться / Join](https://telegram.me/+IY-hH2ATgOY4ODYy) |
 | Хабаровск / Khabarovsk | [Присоединиться / Join](https://telegram.me/+oAS21aqp8uc3NDIy) |
+| Хейлбронн / Heilbronn | [Присоединиться / Join](https://telegram.me/+DzTUM0oeQL05Y2Uy) |
 | Хельсинки / Helsinki | [Присоединиться / Join](https://telegram.me/+0Z8isPJC2Js0ZjQy) |
 | Хургада / Hurghada | [Присоединиться / Join](https://telegram.me/+CrGrFUvmPHRlN2Ey) |
 | Цюрих / Zurich | [Присоединиться / Join](https://telegram.me/+rbSGiNE5RHtkYThi) |
 | Челябинск / Chelyabinsk | [Присоединиться / Join](https://telegram.me/coffeecode_chelyabinsk) |
 | Череповец / Cherepovets | [Присоединиться / Join](https://telegram.me/+g00oGdAfR7VjNWJi) |
+| Штутгарт / Stuttgart | [Присоединиться / Join](https://telegram.me/+QZV8DSfOlO5jNTE6) |
 | Шымкент / Shymkent | [Присоединиться / Join](https://telegram.me/+hNpf0Lo46-UxY2Vi) |
 | Ярославль / Yaroslavl | [Присоединиться / Join](https://telegram.me/coffeecode_yaroslavl) |
 
@@ -190,4 +202,4 @@ Can't find your city? Reach out — and we'll create a chat!
 
 ---
 
-*Обновлено / Updated: 13.12.2026 10:00 (MSK) | Всего городов / Total cities: 143*
+*Обновлено / Updated: 14.12.2026 14:40 (MSK) | Всего городов / Total cities: 155*
